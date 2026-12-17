@@ -11,7 +11,7 @@ Find Anything has a shared Rust core in `crates/findanything-core`, an AppKit cl
 - Linux x64 with X11 or Wayland development libraries, xkbcommon, OpenSSL 3,
   and GIO (`gio`). There is no GTK UI dependency. The release build targets
   Ubuntu 22.04 or compatible newer distributions, not every Linux distribution.
-- Node.js 24+ for the website and optional `npm` convenience commands; the desktop itself does not need Node.
+- Node.js 26.15.1+ for the website and optional `npm` convenience commands; the desktop itself does not need Node.
 - Python 3.9+ for native support scripts/tests, and [uv](https://docs.astral.sh/uv/)
   (CI/orbs pin 0.12.23). These scripts use only the standard library: `uv run
   --no-project` uses the available interpreter without creating a project or
