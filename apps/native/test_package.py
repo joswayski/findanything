@@ -60,7 +60,7 @@ class PackageTests(unittest.TestCase):
                     patch("platform.machine", return_value=arch),
                     patch(
                         "subprocess.check_output",
-                        return_value="Description:\n  \x1b[1mVelopack CLI\n  1.2.158, for distributing applications.\x1b[0m",
+                        return_value="Description:\n  \x1b[1mVelopack CLI\n  1.3.39-g8d2844f (prerelease), for distributing applications.\x1b[0m",
                     ) as version,
                     patch("subprocess.run") as run,
                     patch.dict(

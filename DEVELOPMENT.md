@@ -114,9 +114,9 @@ Neither proves physical GPU/desktop acceptance.
 
 ## Native packages and automatic updates
 
-The shared updater uses pinned **Velopack 1.2.158**, not Tauri's updater. Installed builds check GitHub on launch and every six hours, download a newer package, and apply it at the next process launch. They do not interrupt active searches to restart. The native menu exposes Check for updates and Restart to update. Bare `cargo`/SwiftPM builds have updates disabled. Model caches and SQLite data live outside the package replacement directory.
+The shared updater uses pinned **Velopack 1.3.39-g8d2844f** (an upstream prerelease; the first Velopack on the patched `zip` 9 line), not Tauri's updater. Installed builds check GitHub on launch and every six hours, download a newer package, and apply it at the next process launch. They do not interrupt active searches to restart. The native menu exposes Check for updates and Restart to update. Bare `cargo`/SwiftPM builds have updates disabled. Model caches and SQLite data live outside the package replacement directory.
 
-Install .NET SDK 8 and `dotnet tool install --global vpk --version 1.2.158` on the target OS. After a release build, stage an **unsigned local test package** with:
+Install .NET SDK 8 and `dotnet tool install --global vpk --version 1.3.39-g8d2844f` on the target OS. After a release build, stage an **unsigned local test package** with:
 
 ```sh
 uv run --no-project python apps/native/package.py --version 0.2.1 --stage /path/to/new-stage --output /path/to/releases
